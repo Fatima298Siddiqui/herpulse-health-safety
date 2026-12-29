@@ -196,6 +196,6 @@ with tab_safety:
         else:
             st.success("All safety hardware packets are synced with emergency responders.")
         st.dataframe(df_alerts, use_container_width=True, hide_index=True)
-      with tab_json:
+        with tab_json:
            st.caption("Structured JSON payload demonstrating privacy-tokenized clinical records and dual-mode safety telemetry:")
            st.code(json.dumps(data, indent=2), language="json")         
