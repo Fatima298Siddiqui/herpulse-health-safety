@@ -6,7 +6,8 @@ Tokenized women's health clinical cohort analytics platform &amp; dual-mode onli
 
 ### Live Links & Demo
 * **Live Interactive App:** https://herpulse-health-safety-gbf6efsgp9ol4lmnyq4c5x.streamlit.app/
-* **45-Second Video Walkthrough:** https://youtu.be/V3ERYqeAVdo?si=38Euex1a8OiKxEsb. 
+* **45-Second Video Walkthrough:** https://youtu.be/V3ERYqeAVdo?si=38Euex1a8OiKxEsb.
+* * **Research & Venture Pitch Deck (PDF):** [View Pitch deck (Presentation.pdf)](Presentation.pdf)
 
 ### Key Features
 * **Under-Researched Conditions Study Portal:** Enables doctors to log privacy-tokenized patient records (`PT-001+`) across Endometriosis, Adenomyosis, PMDD, and Chronic Pelvic Pain—tracking **Years Undiagnosed** alongside pain and fatigue severity to flag priority specialist referrals.
